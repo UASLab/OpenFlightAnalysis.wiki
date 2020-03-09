@@ -52,6 +52,10 @@ Oblate type earth model, WGS84 is an example in use by GPS, coordinates are in l
 * wDot – Rotation acceleration
 * w – Rotation rate
 * s – Orientation
+* t - time
+* temp - temperature
+* pres - pressure
+
 
 ## Units
 Internal storage and operations use SI units, radians for all angles.
@@ -70,4 +74,5 @@ General: _Measure_ of _Element_ in _Frame_ with respect to _Frame_ in `CoordSyst
 
 * a_BI_B_mps2 – Acceleration of frame B wrt frame I, in coordinate system B, units of m/s^2
 This can be shortened to a_B_mps2 in many cases where the frames are implicitly understood without ambiguity.
+* aX_B_mps2 - Acceleration X-component.
 * rIMU_S_m – Position of the IMU in coordinate system S, units of m. (Implict that IMU is wrt S frame)
